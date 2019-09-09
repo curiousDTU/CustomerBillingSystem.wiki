@@ -1,6 +1,6 @@
 # Requirements to run this code
 
-code is written on gcc compiler
+code requires gcc(GNU Compiler Collection) compiler.
 
 ## Linux
 
