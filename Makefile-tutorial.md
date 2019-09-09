@@ -91,7 +91,6 @@ Using this form of makefile is sufficient for most small scale projects. However
 
   `$(CC) -c -o $@ $< $(CFLAGS)`
 
-
 `hellomake: hellomake.o hellofunc.o` 
 
 `$(CC) -o hellomake hellomake.o hellofunc.o` 
@@ -153,6 +152,7 @@ So what if we want to start putting our .h files in an include directory, our so
 `.PHONY: clean`
 
 `clean:`
+
 `rm -f $(ODIR)/*.o *~ core $(INCDIR)/*~` 
 
 So now you have a perfectly good makefile that you can modify to manage small and medium-sized software projects. You can add multiple rules to a makefile; you can even create rules that call other rules. For more information on makefiles and the make function, check out the GNU Make Manual, which will tell you more than you ever wanted to know (really).
